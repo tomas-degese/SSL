@@ -1,0 +1,5 @@
+https://ftpmirror.your.org/pub/misc/bitsavers/pdf/next/Release_3_Nov93/Object-Oriented_Programming_and_the_Objective_C_Language_Release_3_Jul93.pdf
+pag 200, adicional de la bnf de objective c 
+
+https://www.quut.com/c/ANSI-C-grammar-y.html
+bnf de c
